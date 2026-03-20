@@ -1,4 +1,4 @@
-# 📄 John Doe - Frontend Developer Portfolio
+# 📄 Seng Menghour - Frontend Developer Portfolio
 
 A modern, fully responsive portfolio website with clean code structure, Tailwind CSS styling, and vanilla JavaScript interactivity.
 
@@ -20,6 +20,7 @@ Personal Portfolio/
 ## 🎨 Features Implemented
 
 ### ✅ HTML Structure (index.html)
+
 - **Tailwind CSS CDN** - All styling via utility classes
 - **7 Sections Built:**
   1. Navbar (sticky with mobile menu)
@@ -31,6 +32,7 @@ Personal Portfolio/
   7. Footer (links, copyright, back-to-top)
 
 ### ✅ JavaScript Features (js/script.js)
+
 1. **Dark/Light Mode**
    - Toggle button in navbar
    - Saves preference to localStorage
@@ -67,6 +69,7 @@ Personal Portfolio/
    - Staggered animation delays
 
 ### ✅ Design (Tailwind CSS)
+
 - **Responsive**: Mobile-first approach
 - **Colors**: Blue primary (#3b82f6), with accent colors
 - **Typography**: Clean, readable fonts
@@ -82,6 +85,7 @@ Personal Portfolio/
 ## 🚀 Getting Started
 
 ### 1. Open in Browser
+
 Simply open `index.html` in your web browser.
 
 ```bash
@@ -95,7 +99,9 @@ start index.html
 ```
 
 ### 2. Customize Content
+
 Edit `index.html` to update:
+
 - **Name & Title**: Change "John Doe" and subtitle
 - **Bio**: Update about section text
 - **Projects**: Edit project titles, descriptions, and links
@@ -103,12 +109,16 @@ Edit `index.html` to update:
 - **Skills**: Modify skill percentages
 
 ### 3. Add Images
+
 Place images in `assets/images/`:
+
 - Update image src paths in HTML
 - Recommended: 500x500px for profile, 800x600px for projects
 
 ### 4. Deploy
+
 Upload all files to your hosting:
+
 - GitHub Pages
 - Netlify
 - Vercel
@@ -119,13 +129,16 @@ Upload all files to your hosting:
 ## 📝 File Responsibilities
 
 ### index.html
+
 - All HTML sections
 - Tailwind CSS CDN link
 - Inline custom animations (in `<style>` tag)
 - External JS import: `<script src="js/script.js"></script>`
 
 ### js/script.js
+
 **Seven main features:**
+
 1. Dark Mode Toggle (localStorage)
 2. Mobile Menu Toggle
 3. Scroll Fade Animation (Intersection Observer)
@@ -135,6 +148,7 @@ Upload all files to your hosting:
 7. Error Handling & Display
 
 ### assets/
+
 - `images/` → Profile photo + project screenshots
 - `icons/` → Optional custom SVGs
 
@@ -143,6 +157,7 @@ Upload all files to your hosting:
 ## 🎯 Sections Breakdown
 
 ### 1️⃣ Navbar
+
 - Sticky positioning
 - Logo (JD) on left
 - Navigation links (hidden on mobile)
@@ -150,6 +165,7 @@ Upload all files to your hosting:
 - Mobile hamburger menu
 
 ### 2️⃣ Hero Section
+
 - Full screen height
 - Profile image
 - Name + Typing animation
@@ -158,17 +174,20 @@ Upload all files to your hosting:
 - Scroll down indicator
 
 ### 3️⃣ About Section
+
 - Bio paragraphs
 - Contact details (email, location, experience)
 - Download CV button
 - 4 Stats cards (Projects, Clients, Years, Satisfaction)
 
 ### 4️⃣ Skills Section
+
 - 6 Skill progress bars
 - Skill tags (Git, Webpack, etc.)
 - Scroll fade animations with delays
 
 ### 5️⃣ Projects Section
+
 - 3 Project cards (E-commerce, Todo, Weather)
 - Project gradient backgrounds
 - Tech stack badges
@@ -176,12 +195,14 @@ Upload all files to your hosting:
 - Hover animation (lift effect)
 
 ### 6️⃣ Contact Section
+
 - Contact information (email, location, response time)
 - Social media links (GitHub, LinkedIn, Twitter)
 - Contact form (Name, Email, Message)
 - Form validation with error messages
 
 ### 7️⃣ Footer
+
 - Copyright info
 - Navigation links
 - Social icons
@@ -192,23 +213,32 @@ Upload all files to your hosting:
 ## 🔧 Customization Guide
 
 ### Change Colors
+
 In `index.html`, replace Tailwind color classes:
+
 ```html
 <!-- Blue → Purple -->
 <button class="bg-purple-600 hover:bg-purple-700">Button</button>
 ```
 
 ### Modify Animations
+
 In `<style>` section of `index.html`:
+
 ```css
 @keyframes typing {
   /* Change duration from 4s to your preference */
-  from { width: 0; }
-  to { width: 100%; }
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
 }
 ```
 
 ### Add More Sections
+
 1. Duplicate a section HTML
 2. Give it a unique `id` (e.g., `id="blog"`)
 3. Add link to navbar
@@ -220,11 +250,13 @@ In `<style>` section of `index.html`:
 ## 💡 JavaScript Highlights
 
 ### Dark Mode (with localStorage)
+
 ```javascript
 localStorage.setItem("darkMode", isDark ? "enabled" : "disabled");
 ```
 
 ### Active Navigation (on scroll)
+
 ```javascript
 if (scrollY >= sectionTop - 200) {
   link.classList.add("active");
@@ -232,6 +264,7 @@ if (scrollY >= sectionTop - 200) {
 ```
 
 ### Form Validation
+
 ```javascript
 if (!emailRegex.test(email)) {
   showError("email", "Invalid email");
@@ -239,6 +272,7 @@ if (!emailRegex.test(email)) {
 ```
 
 ### Intersection Observer (for animations)
+
 ```javascript
 const observer = new IntersectionObserver(callback, options);
 element.Observe(element);
@@ -253,23 +287,24 @@ element.Observe(element);
 - **Desktop**: > 1024px
 
 All elements use Tailwind's responsive classes:
+
 ```html
 <!-- Hidden on mobile, visible on md+ -->
-<div class="hidden md:flex">
+<div class="hidden md:flex"></div>
 ```
 
 ---
 
 ## 🎨 Color Palette
 
-| Purpose | Color | Tailwind Class |
-|---------|-------|---|
-| Primary | Blue | `#3b82f6` (`blue-600`) |
-| Light | Light Blue | `#eff6ff` (`blue-50`) |
-| Dark | Dark Gray | `#111827` (`gray-900`) |
-| Accent | Purple | `#a855f7` (`purple-600`) |
-| Success | Green | `#16a34a` (`green-600`) |
-| Warning | Orange | `#ea580c` (`orange-600`) |
+| Purpose | Color      | Tailwind Class           |
+| ------- | ---------- | ------------------------ |
+| Primary | Blue       | `#3b82f6` (`blue-600`)   |
+| Light   | Light Blue | `#eff6ff` (`blue-50`)    |
+| Dark    | Dark Gray  | `#111827` (`gray-900`)   |
+| Accent  | Purple     | `#a855f7` (`purple-600`) |
+| Success | Green      | `#16a34a` (`green-600`)  |
+| Warning | Orange     | `#ea580c` (`orange-600`) |
 
 ---
 
